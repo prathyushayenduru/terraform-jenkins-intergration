@@ -8,17 +8,17 @@ pipeline {
        }
      stage('terraform init') {
      steps {
-      sh '/home/prathyu/terraform/1712/terraform init'
+      sh 'terraform init'
     }
   }
     stage('terraform plan') {
       steps {
-        sh '/home/prathyu/terraform/1712/terraform plan'
+        sh 'terraform plan'
        }
      }
      stage('terraform apply') {
        steps {
-         sh '/home/prathyu/terraform/1712/terraform apply'
+         sh 'terraform apply'
         }
        }
      }
