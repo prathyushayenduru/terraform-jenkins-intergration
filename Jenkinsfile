@@ -28,7 +28,7 @@ post {
    success {
       echo 'terraform lifecycle completed'
 }
-fail {
+failure :{
 echo 'terraform lifecycle failed'
 }
 }
