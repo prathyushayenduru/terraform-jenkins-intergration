@@ -3,7 +3,7 @@ pipeline {
       stages {
        stage('checkout') {
          steps {
-             git branch:'main' , url:''
+             git branch:'main' , url:'https://github.com/prathyushayenduru/terraform-jenkins-intergration.git'
          }
        }
      stage('terraform init') {
