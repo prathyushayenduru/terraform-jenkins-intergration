@@ -22,13 +22,14 @@ pipeline {
         }
        }
      }
-}
+
 
 post {
    success {
       echo 'terraform lifecycle completed'
 }
-failure :{
+failure {
 echo 'terraform lifecycle failed'
+}
 }
 }
